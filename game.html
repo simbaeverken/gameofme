@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+    <script defer src="js/game.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">🏠</a>
+            <a href="info.html">Информация</a>
+            <a href="bot.html">Чат-бот</a>
+            <a href="game.html">Игра</a>
+            <a href="book.html">Книга</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Проверь свои знания!</h2>
+        <div id="question">Как переводится March?</div>
+        <button onclick="checkAnswer('Март')">Март</button>
+        <button onclick="checkAnswer('Апрель')">Апрель</button>
+        <div id="result"></div>
+    </main>
+</body>
+</html>
